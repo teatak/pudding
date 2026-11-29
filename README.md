@@ -9,6 +9,7 @@
   <a href="https://get.microsoft.com/installer/download/9P0T8NV49C51"><strong>Download for Windows</strong></a>
   · <a href="#download-and-install"><strong>Download for macOS</strong></a>
   · <a href="https://teatak.com/products/pudding/">Website</a>
+  · <a href="https://github.com/teatak/pudding-desktop">Desktop source</a>
   · <a href="https://github.com/teatak/pudding-core">Core source</a>
   · <a href="./README.zh-CN.md">中文</a>
 </p>
@@ -99,12 +100,9 @@ Scheduled tasks require Pudding to be running and the configured model connectio
 
 Read the [privacy policy](https://teatak.com/privacy).
 
-## Open-source core and this repository
+## Source code
 
-Pudding's local Agent backend is open source under Apache-2.0 in
-[`teatak/pudding-core`](https://github.com/teatak/pudding-core). The desktop UI, Electron shell, native helpers, and
-packaging are maintained in the private `pudding-desktop` repository. Since 0.3.5, Pudding Desktop uses a
-proprietary license that permits free personal and commercial use; earlier builds retain their original licenses.
+Pudding Desktop and its local agent runtime use the Apache License 2.0. The desktop interface, Electron shell, native helpers and build scripts are in [Pudding Desktop](https://github.com/teatak/pudding-desktop). The Go runtime is in [Pudding Core](https://github.com/teatak/pudding-core). Previously published binaries retain the licenses included with them.
 
 This repository is the public distribution hub:
 

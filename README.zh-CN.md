@@ -9,6 +9,7 @@
   <a href="https://get.microsoft.com/installer/download/9P0T8NV49C51"><strong>下载 Windows 版</strong></a>
   · <a href="#下载与安装"><strong>下载 macOS 版</strong></a>
   · <a href="https://teatak.com/products/pudding/">官网</a>
+  · <a href="https://github.com/teatak/pudding-desktop">桌面源码</a>
   · <a href="https://github.com/teatak/pudding-core">核心源码</a>
   · <a href="./README.md">English</a>
 </p>
@@ -91,9 +92,9 @@
 
 查看[隐私政策](https://teatak.com/privacy)。
 
-## 开源核心与本仓库
+## 源码
 
-Pudding 的本地 Agent 后端以 Apache-2.0 许可开源，位于 [`teatak/pudding-core`](https://github.com/teatak/pudding-core)。桌面界面、Electron 外壳、原生辅助程序和打包工具在私有的 `pudding-desktop` 仓库维护。Pudding Desktop 从 0.3.5 起采用专有许可，允许个人和商业用途免费使用；此前版本保留原有许可证。
+Pudding Desktop 和本地 Agent 后端均采用 Apache License 2.0。桌面界面、Electron 外壳、原生辅助程序和构建脚本见 [Pudding Desktop](https://github.com/teatak/pudding-desktop)，Go 后端见 [Pudding Core](https://github.com/teatak/pudding-core)。历史安装包继续适用各自随附的许可证。
 
 这个仓库是 Pudding 的公开分发中心：
 

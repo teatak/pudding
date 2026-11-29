@@ -12,8 +12,11 @@
 | 已发布构建的来源与文件校验信息 | `teatak/pudding/releases/` |
 | 可公开的商店截图、文案、关键词和图片标题 | `teatak/pudding/assets/store/` |
 | 通用产品宣传素材、README 图片 | 现有 `teatak/pudding/assets/readme/` |
-| 构建脚本、打包配置、验收报告、未公开提交包的归档记录 | 私有 `pudding-desktop` |
+| 桌面源码、构建脚本和打包配置 | [`teatak/pudding-desktop`](https://github.com/teatak/pudding-desktop) |
+| 内部验收记录、未公开提交包的归档 | 私有构建归档 |
 | 官网代码、网页专用派生图片、宣传动画源码 | `teatak.com` |
+
+桌面开源前的清单保留当时的提交和标签。旧源码历史保存在原私库，开源后的源码标签从公开仓库查询。
 
 品牌图形的原始几何仍由 `pudding-desktop` 维护。官网和公开仓库使用其派生文件或明确标注来源的副本，不改变品牌源码的归属。
 
