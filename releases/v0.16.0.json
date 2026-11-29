@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.16.0",
+  "tag": "v0.16.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.16.0",
+    "commit": "304d7287d212b53637b710562a3ea2c17a0c1932"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "4ef870b6ecd501e2319f8491fc161029755c4f9b"
+  },
+  "releaseNotes": "### Desktop source code\n\n- The desktop app, native helpers and build tools are now open source under Apache-2.0, alongside Pudding Core. [Desktop source](https://github.com/teatak/pudding-desktop)\n\n### Codex in Pudding\n\n- With the official Codex CLI installed, select Codex in the local agent model picker and sign in with an eligible ChatGPT account. You can choose a model and switch between saved accounts.\n- Codex and Antigravity keep separate threads, so you can switch between them and return to a previous thread.\n- Paired browsers can use the local agents available on the computer and switch between authorized Codex accounts. Account sign-in and sign-out take place on the desktop.\n\n### Conversations and tools\n\n- Touch scrolling in conversation history now stays where you left it while new output arrives away from the bottom.\n- Search can find matches in long single-line files. Structured patches handle common single-line indentation omissions when the target is unique.",
+  "assets": [
+    {
+      "name": "Pudding-0.16.0-arm64.dmg",
+      "size": 229750467,
+      "sha256": "707671b838a3000cf35ebcb9574b3f72d64e0c18f8300255e99db1bdc460ba12"
+    },
+    {
+      "name": "Pudding-0.16.0-arm64.dmg.blockmap",
+      "size": 243114,
+      "sha256": "4c23baacd9370330d494b408025d53c976fceb6d9228506b9edc8256728e3a42"
+    },
+    {
+      "name": "Pudding-0.16.0-arm64.zip",
+      "size": 229182208,
+      "sha256": "90a93e281d9e85ba72f491e5e824c69e684fbd117ebca006c49dd35c2f4e7c9a"
+    },
+    {
+      "name": "Pudding-0.16.0-arm64.zip.blockmap",
+      "size": 241194,
+      "sha256": "cdd3d75143630534fac1ea4e0579b633f7dcb44fb9f47143ce6ec5fc4fd1a4da"
+    },
+    {
+      "name": "Pudding-0.16.0-x64.dmg",
+      "size": 240847085,
+      "sha256": "890b7285728202c6c90da4fffd5191598bf8a55d97cc0eef24a0e6e8d1253599"
+    },
+    {
+      "name": "Pudding-0.16.0-x64.dmg.blockmap",
+      "size": 252845,
+      "sha256": "5f7ab783f33edabd2c8b28d90c9de0c49b2c1213c9d7e5ecf6feb877d55d33cc"
+    },
+    {
+      "name": "Pudding-0.16.0-x64.zip",
+      "size": 240281314,
+      "sha256": "9f89c7a4194bd1e8fced78b7022f8be5fb798ae3beed35e11c3f627a15c2a6fa"
+    },
+    {
+      "name": "Pudding-0.16.0-x64.zip.blockmap",
+      "size": 249825,
+      "sha256": "54e6db242293bb044ed87815081a356127acc52b57edfe99e1297cdb33816dc6"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "3d2fdee7c7d0b8a5ef8db89363d7597f8603bb1b4182d765078ce0404450554d"
+    }
+  ]
+}
