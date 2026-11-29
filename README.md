@@ -1,7 +1,7 @@
 # Pudding
 
 <p align="center">
-  <strong>Your AI workspace for macOS and Windows.</strong><br />
+  <strong>An open-source desktop AI workspace for macOS and Windows.</strong><br />
   Connect your preferred models. Work with conversations, local projects, documents, and scheduled tasks in one place.
 </p>
 

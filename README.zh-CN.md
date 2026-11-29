@@ -1,7 +1,7 @@
 # Pudding
 
 <p align="center">
-  <strong>适用于 macOS 和 Windows 的 AI 工作台。</strong><br />
+  <strong>适用于 macOS 和 Windows 的开源桌面 AI 工作台。</strong><br />
   连接自选模型，在同一个工作区管理对话、本地项目、文档和定时任务。
 </p>
 
