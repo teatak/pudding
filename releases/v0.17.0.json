@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.17.0",
+  "tag": "v0.17.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.17.0",
+    "commit": "6a3883261bb98379fe26dcccbde13e7ff64a0dd1"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "89252a9218c5ebc0844cb815c7539d4ca728b02e"
+  },
+  "releaseNotes": "### Agent collaboration\n\n- Subtasks can use a different model from the parent conversation. Codex and Antigravity can delegate work and receive the results in the main conversation.\n- Retrying a local agent keeps the original request. If a Codex conversation needs its original account, Pudding tells you to switch back.\n\n### Codex sign-in\n\n- The browser shows the sign-in result in your interface language and offers a button to return to Pudding.\n\n### Conversations and files\n\n- File links such as `src/main.ts:12` open at the referenced line.\n- The conversation shows clearer processing status, and long commands and errors scroll inside their cards.\n- The Plugins, Scheduled Tasks, and Projects shortcuts scroll with the conversation list.",
+  "assets": [
+    {
+      "name": "Pudding-0.17.0-arm64.dmg",
+      "size": 229821811,
+      "sha256": "331c65d2a4c90f2a4dcf8777cc1541a8915b6d4ac88753244f545d20e2eb0131"
+    },
+    {
+      "name": "Pudding-0.17.0-arm64.dmg.blockmap",
+      "size": 242112,
+      "sha256": "c20c60ebf5f0cd32e655e1d2c5a4485d92cf44e1b5020cfc33e3626d37d3a7fd"
+    },
+    {
+      "name": "Pudding-0.17.0-arm64.zip",
+      "size": 229292916,
+      "sha256": "5111ae8913bd97acde96f60ce6269cf420df5e46386064169a09d02c8242164d"
+    },
+    {
+      "name": "Pudding-0.17.0-arm64.zip.blockmap",
+      "size": 241472,
+      "sha256": "6557489ab529c26fad2313edf43fc6f96e61535ccef0f4e28f780cc46c1817da"
+    },
+    {
+      "name": "Pudding-0.17.0-x64.dmg",
+      "size": 240940768,
+      "sha256": "592f25fabfb136c1ed779c1e857222cb0543a72eeeb4f6630a596ccbb12694f6"
+    },
+    {
+      "name": "Pudding-0.17.0-x64.dmg.blockmap",
+      "size": 254596,
+      "sha256": "3e71354aa2cbe8c0f848cfe21c0644ecf110dec4c78ee36054ad671ab12f139b"
+    },
+    {
+      "name": "Pudding-0.17.0-x64.zip",
+      "size": 240409958,
+      "sha256": "fdb2c2ed612f00d092038b083b1c6f26ea450368e675ddfaa06cf66232aa899f"
+    },
+    {
+      "name": "Pudding-0.17.0-x64.zip.blockmap",
+      "size": 249702,
+      "sha256": "e60e58b9035fdb1afa764d4670bac58aafd2faacaa21f42a479c748ba2e469a8"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "332fe5c259dbde531dc5d53bc5907747cbcfe3caae920a835545a5b0f9a85405"
+    }
+  ]
+}
