@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.18.0",
+  "tag": "v0.18.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.18.0",
+    "commit": "b7241b3314fe558213f80e2f150c7038946a4390"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "3dad1d965ca84c3cf2874c3d007fa6cc834ae3d6"
+  },
+  "releaseNotes": "### Puddy and delegated work\n\n- Use your local Codex sign-in with Puddy in the desktop app. Puddy can use your profile and relevant memories during the conversation.\n- New assignments use a configured API model. When you use Codex with Puddy, completed results are available on your next message.\n- Send messages directly to use your local Antigravity sign-in. Delegated Antigravity work uses a configured API model.\n\n### Model picker and tools\n\n- Gemini models show their available thinking levels. Gemini 4 Neon and Hydrogen offer Extra high.\n- Open Antigravity usage from the model picker.\n- Local agents discover and invoke Pudding tools through `discover_tools` and `run_tool`.\n\n### Updates\n\n- Pudding keeps checking for newer versions while an update is ready to install. A newer version can replace the one already downloaded.",
+  "assets": [
+    {
+      "name": "Pudding-0.18.0-arm64.dmg",
+      "size": 229848606,
+      "sha256": "199d79b9c528979d5ba187da353ec226da7b03da8cc5c255d8275a4d7f213da0"
+    },
+    {
+      "name": "Pudding-0.18.0-arm64.dmg.blockmap",
+      "size": 242996,
+      "sha256": "7d0bcf6bf2a99004c547126a175c569dd01e980976896a03dfc1ba55b6d66712"
+    },
+    {
+      "name": "Pudding-0.18.0-arm64.zip",
+      "size": 229303702,
+      "sha256": "efa13e251241bd058bb9b99adaf47af43041bb6bd47ad636455e16d56c8658ed"
+    },
+    {
+      "name": "Pudding-0.18.0-arm64.zip.blockmap",
+      "size": 241317,
+      "sha256": "40793fdab0c2815b66a9df7a8ac45f26e3c23bf57d1e46269dc6725f3e2d7186"
+    },
+    {
+      "name": "Pudding-0.18.0-x64.dmg",
+      "size": 240924766,
+      "sha256": "51171dcb9d51394fae8cb426c722a053d0e931e7071fd18e7dc4bf50d1665e70"
+    },
+    {
+      "name": "Pudding-0.18.0-x64.dmg.blockmap",
+      "size": 252110,
+      "sha256": "0084e4593ba07184ac7b8a2a316fc74185413e684a42781c0867bbac2e5d6f1f"
+    },
+    {
+      "name": "Pudding-0.18.0-x64.zip",
+      "size": 240423300,
+      "sha256": "045c62d7e6f8b8e60b740b49edc718b573b96b032032189413a7cf47646dd9c3"
+    },
+    {
+      "name": "Pudding-0.18.0-x64.zip.blockmap",
+      "size": 249894,
+      "sha256": "bd456d7ba238c4a0d4e22eaf67019ff8f7e82549ddb329ebbdab6559dcd17ecd"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "ecc432c9b0e962f5c1e098a8f52650c09ec6af617cbbb3bf14f811e18e6c2a13"
+    }
+  ]
+}
