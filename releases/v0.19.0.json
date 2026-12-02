@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.19.0",
+  "tag": "v0.19.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.19.0",
+    "commit": "2210f2f0fc311934b3237c7b74faa6f0e5c1ed80"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "4e5d307b73b9276459e42371841dc3bdfae5e886"
+  },
+  "releaseNotes": "### Conversation progress and model controls\n\n- Follow multi-step work in a live plan card that shows the current step and how many steps are complete.\n- Choose a reasoning level by clicking its label or dragging the slider. The picker previews the level as you drag.\n\n### Puddy and Antigravity\n\n- Give Puddy several assignments at once. Each runs in its own conversation, and its task card links to the corresponding work and result.\n- Use a local Antigravity model for delegated work and scheduled tasks that start a new conversation.\n- See Antigravity quota by model group and its reset time in the desktop model picker.\n\n### Projects and the built-in browser\n\n- Choose the model that writes Git commit messages for your project.\n- Open developer tools for the active browser tab from the menu or keyboard shortcut.\n- Fixed an issue where reloading a crashed browser popup could report “Target crashed” even after the page had loaded.",
+  "assets": [
+    {
+      "name": "Pudding-0.19.0-arm64.dmg",
+      "size": 229905971,
+      "sha256": "55547f68b062e7913044adffb3a0a3cc59b99a6d37586ad13cb3e43ebfc26361"
+    },
+    {
+      "name": "Pudding-0.19.0-arm64.dmg.blockmap",
+      "size": 240759,
+      "sha256": "bd04287d42e0a9501fd7c8176bfa0775284c1a16e8f8dde4b1863fa2ecc8a06c"
+    },
+    {
+      "name": "Pudding-0.19.0-arm64.zip",
+      "size": 229365931,
+      "sha256": "97b18a35bb04ff9dcd752f50d8454ee88ffd2a6d070408156c4e6bab49e46c0a"
+    },
+    {
+      "name": "Pudding-0.19.0-arm64.zip.blockmap",
+      "size": 240698,
+      "sha256": "a9286acc0f605a4003640b702a42c0dcbb1210fa2d9d9c2bff2c0e3db214ac1a"
+    },
+    {
+      "name": "Pudding-0.19.0-x64.dmg",
+      "size": 240986033,
+      "sha256": "433e665acf372092d83e905316c827ebacf98bcbdd59474d380768ebea157333"
+    },
+    {
+      "name": "Pudding-0.19.0-x64.dmg.blockmap",
+      "size": 252953,
+      "sha256": "9fa72cfd75cd3bae3df1a5cf8837ee22026b012b60ce9420844ea097fae3b547"
+    },
+    {
+      "name": "Pudding-0.19.0-x64.zip",
+      "size": 240490067,
+      "sha256": "69ec2755287935e818ff5bafb459a5eff16d75598903b41e033d6c657f9dd28a"
+    },
+    {
+      "name": "Pudding-0.19.0-x64.zip.blockmap",
+      "size": 250131,
+      "sha256": "f1990ab45f53f1481b070cc7de2ea3da1697c604e8a05e353509098d595e7c4b"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "606bb4638ec80456dd8c5aa55f7c0838dcb836af9720d89e8fcb8f592f166781"
+    }
+  ]
+}
