@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.20.0",
+  "tag": "v0.20.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.20.0",
+    "commit": "8e8fe88e48cfe8eb199aed27c9e2190cd564d1b1"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "64151e43eb4e1b546786132367a76bbcfa70b6b7"
+  },
+  "releaseNotes": "### Projects and conversations\n\n- Drag project folders into the order you want, or choose **Make primary** to move a folder to the top.\n- Select a Git repository by clicking its row. Colored markers in the diff margin show which lines were added or removed in both light and dark themes.\n- See where you switched models in a conversation, including when you reopen it or load older messages.\n- Files ignored by Git are excluded from the turn’s change list and its undo and redo actions.\n\n### Working with agents\n\n- In a conversation linked to an external agent, choose **Type here** to edit your draft in Pudding. The input locks again after five minutes of inactivity.\n- Codex shows the sign-in result when you return to Pudding and can renew credentials during a long turn.\n- Antigravity can resume the same conversation after you change its working directory.",
+  "assets": [
+    {
+      "name": "Pudding-0.20.0-arm64.dmg",
+      "size": 229907620,
+      "sha256": "c8f0bae9f4c16e87f8a01fb8f3f121e9bd91f3e8ed1a9d23651c4f01a3ec9556"
+    },
+    {
+      "name": "Pudding-0.20.0-arm64.dmg.blockmap",
+      "size": 243572,
+      "sha256": "0b5fd447b104186316b2e165ae30d17421564146b5f3339da66a51d89c5f2f10"
+    },
+    {
+      "name": "Pudding-0.20.0-arm64.zip",
+      "size": 229392711,
+      "sha256": "fea33b8defa201f12bfd12deccef63718025cfe1e1091bf30df6adbca902cdc9"
+    },
+    {
+      "name": "Pudding-0.20.0-arm64.zip.blockmap",
+      "size": 241498,
+      "sha256": "91d48c10c1304c0b5f8e461e7b6f09a6cab2e0d2c20560152c60e7d26aa64c49"
+    },
+    {
+      "name": "Pudding-0.20.0-x64.dmg",
+      "size": 240995604,
+      "sha256": "906cde64af4cb65fd8368368c8c57f34af0ea279875d915f359a66ce80587497"
+    },
+    {
+      "name": "Pudding-0.20.0-x64.dmg.blockmap",
+      "size": 251049,
+      "sha256": "b15684b86118fbcb9c0e328fa96f088f2064c372e0251df0b28ffecf5d30c863"
+    },
+    {
+      "name": "Pudding-0.20.0-x64.zip",
+      "size": 240519501,
+      "sha256": "9e0f6478a0e4fe4495af91cb76782e1970f2f188186858dc6c6c89a251bed4e2"
+    },
+    {
+      "name": "Pudding-0.20.0-x64.zip.blockmap",
+      "size": 250412,
+      "sha256": "9c9181930600681d5227c0deb3a260b56138fbedb8f5a42cb14940bf1d6a55bc"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "610924e656f7d75dd66430933c3ed1236aca51fe74321a87f60d6bde00f7ea12"
+    }
+  ]
+}
