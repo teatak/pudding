@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.21.1",
+  "tag": "v0.21.1",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.21.1",
+    "commit": "3631842c9f5956f21ce11233624566e0a24ef2d2"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "01c2ac43a42101b403d229ead7b24396a6b67e82"
+  },
+  "releaseNotes": "### Appearance and interactions\n\n- The composer shows a holiday theme from December 1 through 25.\n- Refreshed navigation and provider icons. Model names are easier to read in the picker and conversation history.\n- Updated archive and download notifications, with clearer **Undo** and **Show in folder** actions.\n- Fixed notification details sometimes reopening after you collapse them with the keyboard.\n\n### Agents and images\n\n- Read Antigravity plans in the approval panel and revisit them in the conversation.\n- Agents that remember the old authorization tool name can still request approval.\n- Fixed cases where previewing an image first could prevent downloading the original.\n- Applied upstream security fixes to a library used by Codex sign-in.",
+  "assets": [
+    {
+      "name": "Pudding-0.21.1-arm64.dmg",
+      "size": 230085501,
+      "sha256": "afb695c9abba854afba69174189ffd5ed2072289f7c6204a46d20ba8dbbd8ca3"
+    },
+    {
+      "name": "Pudding-0.21.1-arm64.dmg.blockmap",
+      "size": 243544,
+      "sha256": "9969cc3b7c7715b950f632f8336bf00a6856f5aa205f48da5a95e3980c69e3c0"
+    },
+    {
+      "name": "Pudding-0.21.1-arm64.zip",
+      "size": 229532892,
+      "sha256": "0646617d82a7a1d67ed1f074b6f59017052694b440675bfb2dfe0bbc2389e612"
+    },
+    {
+      "name": "Pudding-0.21.1-arm64.zip.blockmap",
+      "size": 241249,
+      "sha256": "5206903da10eeaba115f2f3f9fa1c47f53b16b3f1b6b1d29cea90a91622393a7"
+    },
+    {
+      "name": "Pudding-0.21.1-x64.dmg",
+      "size": 241199158,
+      "sha256": "0d3af58375d4d3f15061deaf2315991960b6bc3b9ee8e7fe58c594e78bc598c7"
+    },
+    {
+      "name": "Pudding-0.21.1-x64.dmg.blockmap",
+      "size": 253840,
+      "sha256": "807b918fe068f4f065b47f60f69f322e5bf1cd7e4c3302e6a957645abaa0d8fa"
+    },
+    {
+      "name": "Pudding-0.21.1-x64.zip",
+      "size": 240679092,
+      "sha256": "92a4fbdb1596f0dcb60184c4ad386ec04f79045ab080a700584f9f6a5fb34316"
+    },
+    {
+      "name": "Pudding-0.21.1-x64.zip.blockmap",
+      "size": 249913,
+      "sha256": "389e858bb54d1d26f203a177275ceba2570f6344c6f907e981d80a9d1233936e"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "f17f4a4d272e645c2b14ae569817c6ed2d1069afc1ea9d631d9b5050eb9ad4d7"
+    }
+  ]
+}
