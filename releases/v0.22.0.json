@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.22.0",
+  "tag": "v0.22.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.22.0",
+    "commit": "0a51b94ee7e33d933d3f55e9483be9eeaefcccfe"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "24ee4d0bd725b32036bf057265333175aaaf6305"
+  },
+  "releaseNotes": "### Antigravity\n\n- Answer questions in the conversation using single-choice, multiple-choice, and free-text fields. Reopen an unanswered question from the transcript while it is still active.\n- Continue answering questions delivered as chat text, including after restarting Pudding.\n- Expand a short error message to see the original diagnostic when Antigravity runs out of output retries.\n\n### Models and interface\n\n- Model turns can continue using tools until they finish. Model settings no longer include a fixed tool-round limit, and older profiles can still be edited.\n- Completion notifications show the assistant's latest reply.\n- The context panel shows the last finished turn’s reported use for API models, Antigravity, and Codex. Codex totals include multiple calls in a turn after resuming a conversation. The panel also shows local agents’ reported context occupancy and the number of usage reports.\n- Refined the seasonal composer artwork, model picker icons, and spacing in new conversations.",
+  "assets": [
+    {
+      "name": "Pudding-0.22.0-arm64.dmg",
+      "size": 230078335,
+      "sha256": "c919f2918bfdfe51e3c2c14fef9e2ac9f99ed7f8bf03f3fd48cf2ddccfcec8ed"
+    },
+    {
+      "name": "Pudding-0.22.0-arm64.dmg.blockmap",
+      "size": 244101,
+      "sha256": "7222736525cd2ee2d19338d0ef54adb285db5fac41a51801d4f00af223e609fe"
+    },
+    {
+      "name": "Pudding-0.22.0-arm64.zip",
+      "size": 229566318,
+      "sha256": "088e5efc8262f964584be97b722f59f8c190d4970506928176ed223f1a654f98"
+    },
+    {
+      "name": "Pudding-0.22.0-arm64.zip.blockmap",
+      "size": 241623,
+      "sha256": "2255692347f1e1c5c8569a86f159357a54d04015a08eec5fc60f0b885ec6da43"
+    },
+    {
+      "name": "Pudding-0.22.0-x64.dmg",
+      "size": 241215380,
+      "sha256": "f24469bc041959aa1d3be2172cc8a72351c643677469c26756691834f55b78f1"
+    },
+    {
+      "name": "Pudding-0.22.0-x64.dmg.blockmap",
+      "size": 252694,
+      "sha256": "e70f4d3e8acd0c24e11a574ee8d882bd982c4679f5c46f8e766957099d476ab6"
+    },
+    {
+      "name": "Pudding-0.22.0-x64.zip",
+      "size": 240715390,
+      "sha256": "dae211319bd4af65895100ef15db68be6354c259bc6d3507a0170738f9f70944"
+    },
+    {
+      "name": "Pudding-0.22.0-x64.zip.blockmap",
+      "size": 250411,
+      "sha256": "9e5261f80b5428cb4127cd8e2ea96a2d64789badecac6cb94b951cba99ea4f7b"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "3aaf9cdc38592806d793a2569f641aeac6d101175a9d63e9b5d4a58ffe661c49"
+    }
+  ]
+}
