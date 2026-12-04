@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.21.0",
+  "tag": "v0.21.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.21.0",
+    "commit": "71394c0f54a7f39f32c1a0cee434ed94d4f6800b"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "d58783a70dd7b558233c449b2e958ebb4ee0d15e"
+  },
+  "releaseNotes": "### Images and projects\n\n- Open local images beside the conversation, zoom in, and download the original image. Agents can also show images they generate directly in the conversation.\n- The workspace hides the empty file tree when there are no project folders. Use **Back to current file** to find the open file in the tree.\n\n### Browser and agents\n\n- The built-in browser shows agents how controls are grouped, so they can pick the right button when several rows use the same label.\n- On Mac, Computer Use can target a specific editor when entering or pasting text.\n- Subsessions are now called subagents in the conversation and tool labels.",
+  "assets": [
+    {
+      "name": "Pudding-0.21.0-arm64.dmg",
+      "size": 230037290,
+      "sha256": "f9cef9c9d29dac8b22b759d6ddb44cd866b4a7cafa512b1b02f23961f5362eed"
+    },
+    {
+      "name": "Pudding-0.21.0-arm64.dmg.blockmap",
+      "size": 243018,
+      "sha256": "b858e05f36a4ed2736a98bae6a2c5a65cb815125f05cb6343720a5d3ab3b2a06"
+    },
+    {
+      "name": "Pudding-0.21.0-arm64.zip",
+      "size": 229515687,
+      "sha256": "df8f56c94d3a9473459d47d9b164229027961edaf8c88786906611b879310ad2"
+    },
+    {
+      "name": "Pudding-0.21.0-arm64.zip.blockmap",
+      "size": 241142,
+      "sha256": "2b8addfeceacd16114517f82c9c16e52aa36879ee486d1e15a2a027a860ecb1b"
+    },
+    {
+      "name": "Pudding-0.21.0-x64.dmg",
+      "size": 241151667,
+      "sha256": "d1959138050650a774ae86e46d25fd2c42b8dbd5f269d9d44cb033ea7f483fe4"
+    },
+    {
+      "name": "Pudding-0.21.0-x64.dmg.blockmap",
+      "size": 252811,
+      "sha256": "e2f7b5d9b77fca296aeea15f75b6017cb977a7963e2ab6fba8793e0f60b71381"
+    },
+    {
+      "name": "Pudding-0.21.0-x64.zip",
+      "size": 240658488,
+      "sha256": "f82236c317385a37a432e1d54f9f6fcea87b615a7124bfffe5c1a1d7b10a4d49"
+    },
+    {
+      "name": "Pudding-0.21.0-x64.zip.blockmap",
+      "size": 249403,
+      "sha256": "d987ec120f63a0fa6fa9f1252ef8064ad1a91f645fb2ae41e8cf8b609061e905"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "5227ba912986f33eb0544e553343743e270ae0841e13921f14dd3cdf33b1f008"
+    }
+  ]
+}
