@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.22.1",
+  "tag": "v0.22.1",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.22.1",
+    "commit": "358f76363fd8d122b25d09eeb8d98773339bccbd"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "84f88060abf41db606e388adbf514c0e4c7de527"
+  },
+  "releaseNotes": "### Context usage\n\n- The usage panel shows measured context occupancy and the estimate for the next message separately. The panel indicates when a measurement is unavailable.\n- Compaction refreshes the context display and keeps the conversation’s usage totals.\n\n### Seasonal decorations\n\n- Hide the winter decorations from the composer or switch them back on in General settings.\n- Refreshed the snowfall and winter decorations in the composer.",
+  "assets": [
+    {
+      "name": "Pudding-0.22.1-arm64.dmg",
+      "size": 230101705,
+      "sha256": "e9ea4f74aaa3a69c765df9e0b3dcd3cffec299f7d2acb3085917026865efa774"
+    },
+    {
+      "name": "Pudding-0.22.1-arm64.dmg.blockmap",
+      "size": 242220,
+      "sha256": "c1749b63f3d94fe689945da51fd8cfa8736e08c90904cae01210db9b840fef4c"
+    },
+    {
+      "name": "Pudding-0.22.1-arm64.zip",
+      "size": 229571074,
+      "sha256": "a34e3e1327cbb36e7f8ffb4aa4964298b7923b09a2e3f7788b09548d314cab3a"
+    },
+    {
+      "name": "Pudding-0.22.1-arm64.zip.blockmap",
+      "size": 242193,
+      "sha256": "a2f5e5f199409308915fbabf90c3a29eebd5774db059b4c5108ad33c31bfd14c"
+    },
+    {
+      "name": "Pudding-0.22.1-x64.dmg",
+      "size": 241269013,
+      "sha256": "e1c488375dc289d600fa742584c67a8116e1da1179d02831a1f288b7371c2923"
+    },
+    {
+      "name": "Pudding-0.22.1-x64.dmg.blockmap",
+      "size": 254200,
+      "sha256": "be9a2009a534b36a95ec41f26c050793d35651edc18b97992fa26bce7d0aa2b0"
+    },
+    {
+      "name": "Pudding-0.22.1-x64.zip",
+      "size": 240721860,
+      "sha256": "cbb98b220e8cc47ec8ac150c8171f86c2079df486c75c49a28485ed4c2f3cc57"
+    },
+    {
+      "name": "Pudding-0.22.1-x64.zip.blockmap",
+      "size": 249862,
+      "sha256": "f9ecf3d2bb712d8c47c72e5c8824ed4ef19d59f3b4f0d607a67e026d7a8a3de5"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "5c1d904136623ae727ac955bf5b2c9f51a41c0d4d9d8d4c65a1d80e8e472f40a"
+    }
+  ]
+}
