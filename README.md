@@ -47,6 +47,7 @@ OpenRouter, Buzz, and Ollama, with support for compatible endpoints.
 
 - Choose a model and reasoning effort for each task.
 - Run local models through Ollama, or connect a team gateway through [Buzz](https://teatak.com/products/buzz/).
+- Connect a locally installed **Codex CLI** (sign in with your ChatGPT/Codex accounts, with multi-account switching) or **Antigravity CLI** over ACP to use their models, reasoning effort, and quota alongside API providers.
 - Keep several conversations running independently, each with its own model, tools, and permissions.
 - Pin, search, and archive sessions, or branch from an answer to explore another direction.
 
@@ -86,6 +87,7 @@ Scheduled tasks require Pudding to be running and the configured model connectio
 
 - Use the built-in browser to open pages, click, type, capture screenshots, and read content beside the conversation.
 - Add plugins for services such as GitHub and Gmail, connect MCP servers, and turn routines into reusable skills.
+- Expose a Pudding session as an **MCP server** so external AI clients (such as Gemini, Claude, or Codex) can use Pudding's local project files, commands, built-in browser, Studio, computer use, and approval controls with a live timeline in Pudding.
 - Dictate messages with local speech recognition; voice assets are an optional download.
 - On **macOS**, computer use can view and operate native apps with your permission. **Windows does not currently
   include native computer use**; the built-in browser remains available.
