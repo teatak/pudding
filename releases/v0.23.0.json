@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.23.0",
+  "tag": "v0.23.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.23.0",
+    "commit": "4832c9a722dc11d27c3a779ce88591a226f5bc07"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "8e91c3ca71b596d343b95c8cb05ff88957e19524"
+  },
+  "releaseNotes": "### Session collaboration\n\n- Send tasks across sessions with optional result collection, and reference another session directly from the `@` mention menu.\n- Open `session://` links directly and view collaboration task progress in the conversation.\n- Notify the originating session when a queued collaboration task is archived before completion.\n\n### Project Git and files\n\n- Fetch, pull, and push directly from the project Git bar, with clear status when a branch has no upstream remote and push disabled when no commits are ahead.\n- Preserve commit message drafts and the active repository when opening the branch menu, alongside refined Git panel layout and file status tooltips.\n- Compact single-child directory chains in the project file tree for faster navigation.\n\n### Usage and models\n\n- Break down and filter daily usage statistics by model in Usage settings, with catalog profiles and local agent display names.\n- Support Antigravity quota lookup over remote connections, and hide `/compact` in local agent sessions where it does not apply.\n\n### Tools and browser\n\n- Improved built-in browser wait matching, typing resilience, and element observation.\n- Improved file patch shortcuts, macOS Swift/Xcode tool isolation, and Codex CLI executable discovery.",
+  "assets": [
+    {
+      "name": "Pudding-0.23.0-arm64.dmg",
+      "size": 230245044,
+      "sha256": "a961785bdfb5e0700dbed22d35159c240385de4a81c6337bd334e7ea18d8b70a"
+    },
+    {
+      "name": "Pudding-0.23.0-arm64.dmg.blockmap",
+      "size": 243832,
+      "sha256": "fac4422aeb538c5e309e3d6baa8fd00c0e9918e73bbb131a531d667c28f09521"
+    },
+    {
+      "name": "Pudding-0.23.0-arm64.zip",
+      "size": 229700746,
+      "sha256": "92ca615e8ccebd4bf446936459e396ad54d35c5f3dbcbbdae80c6fc5f05bba78"
+    },
+    {
+      "name": "Pudding-0.23.0-arm64.zip.blockmap",
+      "size": 241566,
+      "sha256": "c470197c0535b41ae1b8c060ab8b68e278607f180a0771d3935d132c018b296c"
+    },
+    {
+      "name": "Pudding-0.23.0-x64.dmg",
+      "size": 241347252,
+      "sha256": "995c612b78fb076408f9be62fef8208bedd5b8a3ba5aa7017261708e99087d8f"
+    },
+    {
+      "name": "Pudding-0.23.0-x64.dmg.blockmap",
+      "size": 250464,
+      "sha256": "c0f8b81594a11f1c80a18eeeac48165b1ad34f3d5fef6f47d7c1c8204419df11"
+    },
+    {
+      "name": "Pudding-0.23.0-x64.zip",
+      "size": 240858041,
+      "sha256": "3b2db2e0e35947a42954e165b674856ea245ed86c0a923b7e0a98b4beb65865a"
+    },
+    {
+      "name": "Pudding-0.23.0-x64.zip.blockmap",
+      "size": 250274,
+      "sha256": "682ef1c6c0002f6edd580aec66fc20232f5e8be99b5f4de1f3f18f882fba35f7"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "595c291b42b0ea7a1c5f7dab8ba2f989671009f90cc66a744f3ebdb56de1709c"
+    }
+  ]
+}
