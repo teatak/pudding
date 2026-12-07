@@ -92,6 +92,8 @@ Scheduled tasks require Pudding to be running and the configured model connectio
 - On **macOS**, computer use can view and operate native apps with your permission. **Windows does not currently
   include native computer use**; the built-in browser remains available.
 
+![Connect Gemini App to a Pudding session via MCP](./assets/readme/mcp-gemini-en-us.gif)
+
 ## Data and privacy
 
 - Conversations, settings, the local database, plugins, skills, and optional runtime assets are stored locally in
