@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.24.0",
+  "tag": "v0.24.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.24.0",
+    "commit": "0af31f8894a8b0f78c6b2a3e8b1cb5c8d6c9f490"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "9f0db17dfa2e570b35c623ee23f7a8063ad0dccb"
+  },
+  "releaseNotes": "### Project Git\n\n- Browse commit history and inspect changes by commit and file.\n- Amend or undo the latest eligible commit.\n- Merge branches, choose which side to keep for each conflict, and finish or abort a merge from the Git panel. A merge can finish when the resolved files match the current branch.\n\n### Editor and browser\n\n- Search and replace text in the project editor, and preview local text files in the workspace.\n- See browser downloads across conversations in one history, with controls to remove completed entries.\n- Refined the composer layout in narrow Studio panels and improved typing in embedded webpages.\n\n### Local agents and Windows\n\n- Improved voice handling for local agents and commit message generation with Antigravity.\n- Reduced extra console windows when running local agents on Windows.\n- The Windows Store build also brings cross-session task sharing and usage breakdowns by model to Windows.",
+  "assets": [
+    {
+      "name": "Pudding-0.24.0-arm64.dmg",
+      "size": 230324265,
+      "sha256": "0384cc00dd5bf780e8e883e6867c5b407e7c92912240a878f4c1374787023f2b"
+    },
+    {
+      "name": "Pudding-0.24.0-arm64.dmg.blockmap",
+      "size": 241513,
+      "sha256": "bb2e873a2a00681792cc81af052821ab1dca2a32dc3df0d6a32b395f05bb33c4"
+    },
+    {
+      "name": "Pudding-0.24.0-arm64.zip",
+      "size": 229745718,
+      "sha256": "569a24ecd14c0ab6cf2ea5497784d327259a7f700ad9799a6199241dc9eb8385"
+    },
+    {
+      "name": "Pudding-0.24.0-arm64.zip.blockmap",
+      "size": 241201,
+      "sha256": "e04f1a3d25620c3b4605f72b5ee3d24f266ba2004af26cd363f3a7d824e488ac"
+    },
+    {
+      "name": "Pudding-0.24.0-x64.dmg",
+      "size": 241457721,
+      "sha256": "39dd5f747f02018a2e866ffc6d6e998387fd4b5fa55387384a4806097a15030f"
+    },
+    {
+      "name": "Pudding-0.24.0-x64.dmg.blockmap",
+      "size": 254447,
+      "sha256": "8330ad68cf581a5729c39396c70a67c24357b59563780f5bf4ef9f8d69b719c8"
+    },
+    {
+      "name": "Pudding-0.24.0-x64.zip",
+      "size": 240913450,
+      "sha256": "d1e398b86c542b4ebaad6b934dced21d3948cee57c2fb99f6b48576d51017f16"
+    },
+    {
+      "name": "Pudding-0.24.0-x64.zip.blockmap",
+      "size": 249874,
+      "sha256": "59c0a8279e4521527db2b23cfc5fe0aca8191b37b925da988051eb54a41881c5"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "6acb0fcbf35d3cc25cc8134077005e71c6c246c8d42edf58904547cebb90f7aa"
+    }
+  ]
+}
