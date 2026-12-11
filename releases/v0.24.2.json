@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.24.2",
+  "tag": "v0.24.2",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.24.2",
+    "commit": "f38b88d4159b7490daceff6b81d18b218106e64f"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "3e944cb2cac22e9fad1702d3f3c912744094a382"
+  },
+  "releaseNotes": "### Project and file previews\n\n- Keep the comparison layout when switching between change previews and display the correct comparison when switching files.\n- Select the next open tab when closing the active project tab, and show file and commit details in the open tabs menu.\n- Show when a file has no remaining staged or unstaged changes instead of leaving the previous comparison visible.\n\n### Interface polish\n\n- Improve contrast in the composer, transcript, and workspace panels.\n- Refine the proportions of the animated Christmas sleigh and reindeer.",
+  "assets": [
+    {
+      "name": "Pudding-0.24.2-arm64.dmg",
+      "size": 230314435,
+      "sha256": "17f7be3e1c5c3b2776d439669f73c631cc86ff45af08aa121774a8e65ccca766"
+    },
+    {
+      "name": "Pudding-0.24.2-arm64.dmg.blockmap",
+      "size": 243300,
+      "sha256": "d05ce75435172b0bfe7198099aaf029e93ed9a7c0b0f31ae418a852a1573a21e"
+    },
+    {
+      "name": "Pudding-0.24.2-arm64.zip",
+      "size": 229772376,
+      "sha256": "01d30b4244879dd4343ae2a1a9f9b012931aefddc5d65ee7508c12689fc12be1"
+    },
+    {
+      "name": "Pudding-0.24.2-arm64.zip.blockmap",
+      "size": 241384,
+      "sha256": "8294816801938d2ec67a8a8bea35c4cfd630cb60399dfe8fba4deaa04fec37ba"
+    },
+    {
+      "name": "Pudding-0.24.2-x64.dmg",
+      "size": 241457598,
+      "sha256": "876a2a006ce64263a26016d82f1866327731435a0388fd914a234c6c761d07e5"
+    },
+    {
+      "name": "Pudding-0.24.2-x64.dmg.blockmap",
+      "size": 253970,
+      "sha256": "27963a025250a0c487deaa53e0fd113ac66613d77830687f5333ab8c85397afc"
+    },
+    {
+      "name": "Pudding-0.24.2-x64.zip",
+      "size": 240940954,
+      "sha256": "4614378fd27c26096b3868d808cc3ce5c39fd030757bba792115edf4f5a78381"
+    },
+    {
+      "name": "Pudding-0.24.2-x64.zip.blockmap",
+      "size": 250723,
+      "sha256": "11b40bfe1463a0f6eb593ef118e84647404b294f099ba337bb2754c7ba58fb34"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "ba77a88cb6dfd691f3a50f198a509827a95013d879c582dbdada76effa3a58d0"
+    }
+  ]
+}
