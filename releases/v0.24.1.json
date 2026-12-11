@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.24.1",
+  "tag": "v0.24.1",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.24.1",
+    "commit": "03ca7b05248be0758037bcad674ed9ff50c06611"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "3e944cb2cac22e9fad1702d3f3c912744094a382"
+  },
+  "releaseNotes": "### Conversation history search\n\n- Improved history search to handle punctuated tokens (such as version numbers, paths, and URLs), short literal terms (such as `C#` and two-character CJK queries), and malformed FTS5 queries without syntax errors.\n\n### Seasonal decorations\n\n- Added animated Christmas sleigh and New Year seasonal decorations to the conversation composer.",
+  "assets": [
+    {
+      "name": "Pudding-0.24.1-arm64.dmg",
+      "size": 230328750,
+      "sha256": "905f1cddbbd10b66b08afdbe6243957a4458c77a544db941fc115821865c8bc2"
+    },
+    {
+      "name": "Pudding-0.24.1-arm64.dmg.blockmap",
+      "size": 242405,
+      "sha256": "03759d98f6584863c2797aa61d8feb84e6c7ce388548044051eba628aea4452a"
+    },
+    {
+      "name": "Pudding-0.24.1-arm64.zip",
+      "size": 229771230,
+      "sha256": "fa0a780e4fb99fbe7cbf8177697e62a9e7a8772fed3007d3b33d70ff6044b384"
+    },
+    {
+      "name": "Pudding-0.24.1-arm64.zip.blockmap",
+      "size": 240974,
+      "sha256": "aeb1036a0403e2f6cb56857ce9bd64cb7a6e1b9db4283dfd9128a41c4dc98661"
+    },
+    {
+      "name": "Pudding-0.24.1-x64.dmg",
+      "size": 241485173,
+      "sha256": "2e3ceb4dbe7854673d71584b43e0bc64704fbe1b2b7189a8edff449b774cbd60"
+    },
+    {
+      "name": "Pudding-0.24.1-x64.dmg.blockmap",
+      "size": 255596,
+      "sha256": "5553cd42d981f0806f8fe4fa6e39c57cb4829172397e5d66b1b5d5d59066efd3"
+    },
+    {
+      "name": "Pudding-0.24.1-x64.zip",
+      "size": 240940217,
+      "sha256": "4b2f9e1acfe02ca41da83764fdf63eb22f4e840f9cab84e7c70698b2bae3b190"
+    },
+    {
+      "name": "Pudding-0.24.1-x64.zip.blockmap",
+      "size": 250555,
+      "sha256": "6f0fda4442e7161f59320e64aa0a8ee33ef814bd121e6702b9a18e688b711a00"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "b7439b9d8b25c88ad8fd42cb67cb2b1ad770b2fd1801e3db82e838f1a6334ddb"
+    }
+  ]
+}
