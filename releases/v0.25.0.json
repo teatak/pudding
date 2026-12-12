@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.25.0",
+  "tag": "v0.25.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.25.0",
+    "commit": "2d102e7165d104e680410144dab08b80b6b5dbf4"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "33cde54111f564a86193f64a7c3f1674690f422a"
+  },
+  "releaseNotes": "### Two models in one conversation\n\n- Choose a planning model and an execution model. The planner can send work to the executor and review the result.\n- See which model handled each role and how many tokens it used in the last turn.\n\n### Tool approvals\n\n- In Auto mode, the current model can review individual tool requests. You still control access to folders and apps.\n- Open the approval history in a conversation to see who approved an action. Enable approval diagnostics in Settings to troubleshoot delays.\n\n### Browsing, files and search\n\n- Browser tools can read long pages and tables in sections.\n- Fit an image to the width of the project preview pane.\n- On macOS, agents can search for controls by name, text or role and use nearby fields to distinguish similar results.\n- History search now warns you when results may be incomplete.",
+  "assets": [
+    {
+      "name": "Pudding-0.25.0-arm64.dmg",
+      "size": 230517805,
+      "sha256": "7a2e69c69ff622e784ae6b0faa419b6868506d492978e8df78f78495651cd0cd"
+    },
+    {
+      "name": "Pudding-0.25.0-arm64.dmg.blockmap",
+      "size": 243997,
+      "sha256": "16613ce4d6f66b0a4ff1b710b0eb2183a59985b0dba77e5e0b9404ea39d98bcb"
+    },
+    {
+      "name": "Pudding-0.25.0-arm64.zip",
+      "size": 229980971,
+      "sha256": "af2ccf9f53a354c24a6ca1e0a57caab3f11debf54eeffe65d9a9c5e9e23ad6c0"
+    },
+    {
+      "name": "Pudding-0.25.0-arm64.zip.blockmap",
+      "size": 241954,
+      "sha256": "699574d482dbae061fb651657356b2a7237c193cd657f5d6c1c197de290bea05"
+    },
+    {
+      "name": "Pudding-0.25.0-x64.dmg",
+      "size": 241732799,
+      "sha256": "fcb458444d5fd39230e623bfc16914cc6cd1bacfcc9b252efcf958bb7136f400"
+    },
+    {
+      "name": "Pudding-0.25.0-x64.dmg.blockmap",
+      "size": 251164,
+      "sha256": "953e962cd5f2a56d3b650cf162e7612e06494ad7a10ae522b9ba068e832196dc"
+    },
+    {
+      "name": "Pudding-0.25.0-x64.zip",
+      "size": 241174816,
+      "sha256": "3b429a6542691e522c40eb24e749f1ce79259fa14fb23d47a1c0ab1a13fb1a74"
+    },
+    {
+      "name": "Pudding-0.25.0-x64.zip.blockmap",
+      "size": 250106,
+      "sha256": "ddeb7268092ed652af4dc2da0f915879e0e4bc603b1825ab54b0de3eb4968ac5"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "9bac69d6bd6c07a67b0932568afb4319f7cab81ef9a7167b592e37995dc7e4bc"
+    }
+  ]
+}
