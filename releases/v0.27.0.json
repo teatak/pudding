@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.27.0",
+  "tag": "v0.27.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.27.0",
+    "commit": "619e647ab89cae426587ae60da350f460c82de96"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "e627b229f5d224fdd640047424e367827860829a"
+  },
+  "releaseNotes": "### Browser reading\n\n- Ask an agent to focus on the main text of a page, include matching link addresses or return entire articles and list items that match a search.\n- Agents can read the visible text as they scroll, reducing the need for a separate page read.\n\n### Command approvals and handoffs\n\n- With AI approval enabled in Auto mode, the reviewer can approve eligible Codex and Antigravity commands once within the conversation workspace. You can see the reviewer's explanation when available.\n- Handoffs now show when a task needs your input, changes direction or fails. Missing verification evidence appears as a note for the planner to assess.\n\n### Conversations and workspace\n\n- If conversation history fails to render, you can reload it without losing the current draft.\n- Usage charts show up to eight models individually. Updated model presets and reasoning options.\n- Refined Puddy's appearance and adjusted the editor's selection toolbar to keep highlighted text visible.",
+  "assets": [
+    {
+      "name": "Pudding-0.27.0-arm64.dmg",
+      "size": 230600257,
+      "sha256": "28a461d931e3c089f4644a96df5258143cdce6e39951a0ee2b2da4637e1709d6"
+    },
+    {
+      "name": "Pudding-0.27.0-arm64.dmg.blockmap",
+      "size": 244665,
+      "sha256": "f4aed0f1fcff84e0255790f0319e7b2ee781cb52c2f7052df1615ca05b05d260"
+    },
+    {
+      "name": "Pudding-0.27.0-arm64.zip",
+      "size": 230053339,
+      "sha256": "f890413d7fa93c2ca20207bfa523869ff0b157b6143430080fe35e0084a5104d"
+    },
+    {
+      "name": "Pudding-0.27.0-arm64.zip.blockmap",
+      "size": 241594,
+      "sha256": "cab151acd42ae9d40aabf394e01781f24f0031c2f59151c9659f773714746688"
+    },
+    {
+      "name": "Pudding-0.27.0-x64.dmg",
+      "size": 241805878,
+      "sha256": "b260067842c7079f41b628c5b7064d2525eae53d70695f00113832aebaf01808"
+    },
+    {
+      "name": "Pudding-0.27.0-x64.dmg.blockmap",
+      "size": 255151,
+      "sha256": "80bd05ec1e9e4171f9b4a489852618fe49844be9f3ffc9ecf7639aeba45de07b"
+    },
+    {
+      "name": "Pudding-0.27.0-x64.zip",
+      "size": 241252054,
+      "sha256": "035af53a4a8e545d3ae46df040d045821e8d4bf2aed367c40c4fe586de04b85b"
+    },
+    {
+      "name": "Pudding-0.27.0-x64.zip.blockmap",
+      "size": 250256,
+      "sha256": "522ad526c3fbfc135e80a802905d1c04844b474a8c3ad8d72be9fa2ddbfd6865"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "ba61141bdb94cf49978a6d6849bc3b8079da9467e7d8295640daa35343886150"
+    }
+  ]
+}
