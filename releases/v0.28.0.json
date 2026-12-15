@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.28.0",
+  "tag": "v0.28.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.28.0",
+    "commit": "4042cbeb7aad8248ada0e58407f88bd2ef9ce2ac"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "1a976c43775b02d65ed55f5f9d310ce2e216504c"
+  },
+  "releaseNotes": "### Quote messages\n\n- Select part of a message or reply and click the quote button, or press Command+L on Mac or Ctrl+L on Windows. The quote goes into the draft in the same pane. You can edit your message or remove the quote before sending.\n\n### Start a conversation\n\n- Connect an external agent from a new chat without setting up a model in Pudding. Copying the invitation creates the conversation and keeps your draft intact.\n- The assistant welcome screen now offers model setup alongside the message box. Choosing your first model keeps the input in place.\n\n### Windows commands\n\n- On supported Windows systems, Pudding uses Microsoft Execution Containers to isolate built-in commands. In Auto mode, eligible read-only PowerShell queries can run without an approval prompt. Host access still follows your approval settings.\n\n### Updates\n\n- The sidebar shows download progress and the target version when available. On Mac, the restart action also shows which version will be installed.",
+  "assets": [
+    {
+      "name": "Pudding-0.28.0-arm64.dmg",
+      "size": 230619924,
+      "sha256": "c9163b0140ee4a5514c2a3b389b294a87f0b6d164c4ed6975721dff88a2540fa"
+    },
+    {
+      "name": "Pudding-0.28.0-arm64.dmg.blockmap",
+      "size": 243002,
+      "sha256": "3767fbd08e71deeab9b24c22d63e66ef4f9137bed48131aca8d8c05be1f70f07"
+    },
+    {
+      "name": "Pudding-0.28.0-arm64.zip",
+      "size": 230066212,
+      "sha256": "1b6ad9957b5db8aa6bb12bad63fceef119b35b164c888b5d87f7589dd50153b4"
+    },
+    {
+      "name": "Pudding-0.28.0-arm64.zip.blockmap",
+      "size": 242581,
+      "sha256": "2914f7243829f99620a556edde6dc2bf6800db83523e85da86392cd7123cfda8"
+    },
+    {
+      "name": "Pudding-0.28.0-x64.dmg",
+      "size": 241806245,
+      "sha256": "ddab08aa2a121ce95ed7f00cb5058b35c0d640c2e436adbeaa20175f2173af3f"
+    },
+    {
+      "name": "Pudding-0.28.0-x64.dmg.blockmap",
+      "size": 256106,
+      "sha256": "1811867668c9b1c1886a02a160263be7ae872b4e45eaa6e50192a17c0dd915f6"
+    },
+    {
+      "name": "Pudding-0.28.0-x64.zip",
+      "size": 241261170,
+      "sha256": "583cd423c8ef5bab53154d95e11aa14ef36a14ef52450fb906862e85bfdbd2f5"
+    },
+    {
+      "name": "Pudding-0.28.0-x64.zip.blockmap",
+      "size": 250851,
+      "sha256": "0f2e7a382dede3eb0d608a2683b58b0b23614905f1b423e613a24a56cd628152"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "9acb761f9c84a176e12537eafbe68669489148329afe3a74a960d029117ae7d1"
+    }
+  ]
+}
