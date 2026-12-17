@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.28.1",
+  "tag": "v0.28.1",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.28.1",
+    "commit": "79aeff29ff0482a1040c758b3c0ec4501b2238f9"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "1a976c43775b02d65ed55f5f9d310ce2e216504c"
+  },
+  "releaseNotes": "### Built-in browser\n\n- Websites can no longer change the badge on Pudding’s app icon.\n- When a page refreshes a button in place, the agent can find it again before clicking. If the button has changed or there is more than one match, the agent must check the page again.\n\n### Conversations and projects\n\n- Triple-click to select a paragraph without the Quote button getting in the way. Quoting a paragraph next to a tool result leaves the tool result out.\n- Conversations stay at the latest message when you finish resizing the pane.\n- Switching the primary project folder now moves the row smoothly without a sideways jump.",
+  "assets": [
+    {
+      "name": "Pudding-0.28.1-arm64.dmg",
+      "size": 230604148,
+      "sha256": "bd9d146e7da8fc389ce2cd9db43005376562a2cde59d9b1999e4fd7a5f2a5f7c"
+    },
+    {
+      "name": "Pudding-0.28.1-arm64.dmg.blockmap",
+      "size": 242801,
+      "sha256": "13ca0b5e31a58ceb6cefd21d1b61b5c50ec8f78180d5bc3b35b3630f037f5294"
+    },
+    {
+      "name": "Pudding-0.28.1-arm64.zip",
+      "size": 230067463,
+      "sha256": "0c3a2f95658d3b551ff2718a011e18fb954ae72627ee968d4a8f71ede10343da"
+    },
+    {
+      "name": "Pudding-0.28.1-arm64.zip.blockmap",
+      "size": 241981,
+      "sha256": "9e6ba51981907445c6ffeda8848d909c667da6a2c9dea4d2e7fcf0743a52ef28"
+    },
+    {
+      "name": "Pudding-0.28.1-x64.dmg",
+      "size": 241804567,
+      "sha256": "7d20f02eec2e8cb5dc2ce0d931b21c6a3c8c5d543b814099c56201cb49cab219"
+    },
+    {
+      "name": "Pudding-0.28.1-x64.dmg.blockmap",
+      "size": 253063,
+      "sha256": "0f584496372edc3251c60cc16bcd3bc0f27fc80fc6dd6627264ad5db990182a5"
+    },
+    {
+      "name": "Pudding-0.28.1-x64.zip",
+      "size": 241263159,
+      "sha256": "db954f9ffa0e09210201e8d8e43e128d40a412e9490609ad9c9a8d9412c4c20b"
+    },
+    {
+      "name": "Pudding-0.28.1-x64.zip.blockmap",
+      "size": 250984,
+      "sha256": "a7d748c04fa7fb7e058c69ee45a651ae1fc532408122a38953809a51780631c4"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "372e32f1d1116bc2922e6d6a48ee6182d06fb116d98195805b7be3c885e243bc"
+    }
+  ]
+}
