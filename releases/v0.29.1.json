@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.29.1",
+  "tag": "v0.29.1",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.29.1",
+    "commit": "04cfc71c1cf7ae973d8a652d2b3e265544c995e2"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "c71026ffe8d9d57072ccda6aabdcb179497d0662"
+  },
+  "releaseNotes": "### Set up local agents\n\n- Install a local agent, then test the connection in Settings → Agent. Pudding checks the updated command search path, so you can find a newly installed tool without restarting the app.\n- Follow the setup guide and copy sign-in commands. When a connection check finds that you need to sign in, the guide opens automatically.\n- The model picker has fewer controls. Check agent capabilities in Settings → Agent and refresh models from the picker.\n\n### Plan and review with Qoder CN\n\n- On Macs that support the read-only project sandbox, choose Qoder CN as the lead model in a project handoff. It can plan the work, review the result and ask for revisions. You can also keep using it as the executor.\n\n### Select text in conversations\n\n- Triple-click on either side of a file link icon to select and quote the entire paragraph.",
+  "assets": [
+    {
+      "name": "Pudding-0.29.1-arm64.dmg",
+      "size": 230814573,
+      "sha256": "45a69ce77fedb3200c5c99dcc333fc3e365c02a9f1100b2131c7e609c113a30a"
+    },
+    {
+      "name": "Pudding-0.29.1-arm64.dmg.blockmap",
+      "size": 244000,
+      "sha256": "8846ef372169a2a4b89c439a61582ba42aa8e3e784e35004a841f561cbf14537"
+    },
+    {
+      "name": "Pudding-0.29.1-arm64.zip",
+      "size": 230206572,
+      "sha256": "b18b2787e573f576204d81a32bd7fc99deeebbdf0a5c1ae977675c4574025456"
+    },
+    {
+      "name": "Pudding-0.29.1-arm64.zip.blockmap",
+      "size": 242561,
+      "sha256": "79ce4a4d35a496a27de932e4f4ebd6663c5ab9f79604905cc34912565a3ffde9"
+    },
+    {
+      "name": "Pudding-0.29.1-x64.dmg",
+      "size": 241955206,
+      "sha256": "61ad76d40ff8b7ddf8df8a6dcb2ece8b9eff0073a6f24b9facd783ad674cebd9"
+    },
+    {
+      "name": "Pudding-0.29.1-x64.dmg.blockmap",
+      "size": 254489,
+      "sha256": "b257e44374f0490cce00b7c1216fc24fc069e6f2ab1609ef8341822ef6281cea"
+    },
+    {
+      "name": "Pudding-0.29.1-x64.zip",
+      "size": 241419704,
+      "sha256": "5ede799d6d14a77d320a16beb568b7e8aa2bccade161c2fc560d5860dec81652"
+    },
+    {
+      "name": "Pudding-0.29.1-x64.zip.blockmap",
+      "size": 250440,
+      "sha256": "e670149b3483ac6f03ce8e1a24e680e8c67f0fc937b948bd14985e3494121bf2"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "d7db61e5f83ef562f41e01bd96e97da656fcaf55b70a9fad3b98d65befbdef17"
+    }
+  ]
+}
