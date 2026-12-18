@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.29.2",
+  "tag": "v0.29.2",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.29.2",
+    "commit": "b531790b6aaf84e0b24100864a88e4578deaa461"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "a23532cb70e6b0b591ab0a375929fc6bc75581a3"
+  },
+  "releaseNotes": "### Switch models\n\n- Switch local agent models immediately. Pudding loads the selected model’s reasoning levels in the background and keeps your saved preference while it waits.\n- The model picker stays in place when switching roles. Familiar reasoning levels appear in order of intensity, with the agent’s default preserved.\n\n### Understand approvals\n\n- Click the shield next to an agent action to see how it was approved. When Pudding asks you to decide, the prompt explains why.\n- In ordinary ACP chats, automatic approval allows a verified read of a regular file in an authorized folder for that request only. Choose an AI reviewer for each conversation. Without one, commands and edits that need approval come to you.\n\n### Check context usage\n\n- Qoder and Qoder CN can show the percentage of context used from the linked session record when the agent omits it. If only the percentage is available, Pudding leaves out unknown token counts.",
+  "assets": [
+    {
+      "name": "Pudding-0.29.2-arm64.dmg",
+      "size": 230786542,
+      "sha256": "bd0a2b9d201377cb052628060bb08222d88a2b4c5108b440fa10fae446dd30c1"
+    },
+    {
+      "name": "Pudding-0.29.2-arm64.dmg.blockmap",
+      "size": 244456,
+      "sha256": "78aed7697c14dc3aeb5d7fcf84637f8b145572c0339941fac4a9386375b0e8c5"
+    },
+    {
+      "name": "Pudding-0.29.2-arm64.zip",
+      "size": 230222729,
+      "sha256": "7bfa8189e1f8b2d1b0aa30fc18121425fbf6612f005715e629e6eef5ac2b6515"
+    },
+    {
+      "name": "Pudding-0.29.2-arm64.zip.blockmap",
+      "size": 241491,
+      "sha256": "6a321d6c526590a636eb73c3622a13c8828e3fba59e00a685a4978b19774358d"
+    },
+    {
+      "name": "Pudding-0.29.2-x64.dmg",
+      "size": 241960371,
+      "sha256": "e734f28c735c5ac9941427766138128b6b6b9afd19a1c328e000d2d2b4689e73"
+    },
+    {
+      "name": "Pudding-0.29.2-x64.dmg.blockmap",
+      "size": 256170,
+      "sha256": "13a3f1450df777d4e49801f9afe2c2f502284d4ea756b367b2ee413717f59d9e"
+    },
+    {
+      "name": "Pudding-0.29.2-x64.zip",
+      "size": 241433300,
+      "sha256": "710e3b9bd38a7acbe0ea99143216e0741de65a251f64d08d1843f7b487c67335"
+    },
+    {
+      "name": "Pudding-0.29.2-x64.zip.blockmap",
+      "size": 250329,
+      "sha256": "ef26555fabcfe858deae8d0c747ad7dba57aa2f527d8c7b6aa5ac58595aa14be"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "e4ff8bddd13f575b5529929bfd0480e7a7462ad099c801f8a26aec65b343eb90"
+    }
+  ]
+}
