@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.30.0",
+  "tag": "v0.30.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.30.0",
+    "commit": "f5a68b9892cdf5ac33ed898b85977cb914df1ba4"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "9da60a4565ed5bf4e4538463dc41c83df63bfe0c"
+  },
+  "releaseNotes": "### Use local agents in more places\n\n- Choose an enabled ACP agent for scheduled tasks, Git commit messages, optional AI approvals and task handoffs.\n- Paired browsers can use the preset and custom ACP agents you enable on your computer, including agents you enable later. Sign-in and launch settings stay on the computer.\n\n### Guide a running conversation\n\n- Answer supported agent forms directly in the chat. Queue a follow-up for the next turn, or send guidance to the current turn when the agent supports it.\n- Antigravity and other ACP agents share a model picker. When a model needs to load its reasoning options, you can switch to it right away.\n- Related actions such as file reads and searches stay grouped when you reopen a conversation.\n\n### Resume work across panes and widgets\n\n- In focus mode the sidebar collapses automatically only when the window is narrower than 720 pixels. Your manual preference is preserved when you leave focus mode.\n- With reduced motion enabled, the model picker opens without an animation.\n- Split conversations reopen at the saved ratio. Double-click the divider to restore equal panes.\n- Widgets can notify an agent while a question is waiting for your answer. If delivery fails, the desktop app shows which agent missed the request.",
+  "assets": [
+    {
+      "name": "Pudding-0.30.0-arm64.dmg",
+      "size": 230841368,
+      "sha256": "ff5780b3da46a1eef65720aff8a2bde9fc9e47806fd726c03e2b7e3b8577ebf3"
+    },
+    {
+      "name": "Pudding-0.30.0-arm64.dmg.blockmap",
+      "size": 244821,
+      "sha256": "62b32f508321220e8e2f0aaf50c760401b4335603edcbef4fc04b8b5ac40ea74"
+    },
+    {
+      "name": "Pudding-0.30.0-arm64.zip",
+      "size": 230252597,
+      "sha256": "db88ce102f5c1729787093d642a70091be3814757b55b260c48ce986892df7af"
+    },
+    {
+      "name": "Pudding-0.30.0-arm64.zip.blockmap",
+      "size": 242740,
+      "sha256": "52c8d2147bda40b1c978303d4fa2a68efd4315644562fb23e12677dadb59d34a"
+    },
+    {
+      "name": "Pudding-0.30.0-x64.dmg",
+      "size": 241974649,
+      "sha256": "ea23a2e73cb9a33210c742fdf19a9bdad2cf9879cd3f73903d3b5622b924d9db"
+    },
+    {
+      "name": "Pudding-0.30.0-x64.dmg.blockmap",
+      "size": 253809,
+      "sha256": "ae0c14f982abaf6a88b923de972bc444f992746303ee22681b5309894e3d6c8d"
+    },
+    {
+      "name": "Pudding-0.30.0-x64.zip",
+      "size": 241467274,
+      "sha256": "714461220bc4f28afd346717c587ed3cabca96de84738a6f3104271a547f9a38"
+    },
+    {
+      "name": "Pudding-0.30.0-x64.zip.blockmap",
+      "size": 250923,
+      "sha256": "dfd27f243710e94a858c0cf7d145e1414faa0e4478fbc88836f3e2c71c4c74c2"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "6f73b32fdf18731bfd6458358cc2951a43a2cb80965abe677d6b0310a533f675"
+    }
+  ]
+}
