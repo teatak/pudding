@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.32.0",
+  "tag": "v0.32.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.32.0",
+    "commit": "4f6a414ef1fedc4f4235ab9d5e86659fe0701af4"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "5b7479fafbf9f21e766a563e408580c44b42daf0"
+  },
+  "releaseNotes": "### Talk to your assistant on Windows\n\n- Add a Gemini or OpenAI API profile in Settings → Models and choose Voice Call in the assistant. You can preview voices before calling. Your provider may charge for previews and calls.\n- Switch your default Windows microphone during a call and keep your mute setting. In regular chats, you can dictate text or send a voice message.\n- With a supported model, turn on your camera or share a window or display. The selected provider receives the images you share. Muting the microphone keeps video on. Stop sharing or hang up to stop sending images.\n\n### Choose a tool model for OpenAI Live\n\n- On Mac and Windows, pick the model for tool requests separately from the model you talk to. The available reasoning levels follow the tool model you choose.",
+  "assets": [
+    {
+      "name": "Pudding-0.32.0-arm64.dmg",
+      "size": 231190566,
+      "sha256": "3239b9d5b2846d716fdfc92cbb26fabbd98dea1ffcc5697daec2a145870b8bc3"
+    },
+    {
+      "name": "Pudding-0.32.0-arm64.dmg.blockmap",
+      "size": 243479,
+      "sha256": "0ec3a81d3d252b0ae64a6ce2a7fe66dc0c358fb1aeebb6088555a5f00b296227"
+    },
+    {
+      "name": "Pudding-0.32.0-arm64.zip",
+      "size": 230568848,
+      "sha256": "984ca9aa65014a821fc58b0c814fc97cec5b23f6d57d27d45861de65b913a38d"
+    },
+    {
+      "name": "Pudding-0.32.0-arm64.zip.blockmap",
+      "size": 242403,
+      "sha256": "126add3a56cfe908c3763eb038656a70e7f4d5afbc5836adc80e6626acfe6816"
+    },
+    {
+      "name": "Pudding-0.32.0-x64.dmg",
+      "size": 242352640,
+      "sha256": "e260fc8f0bdcfb17c06c92ccce5eb7c1ae6ec2db26db76210c507890205d5673"
+    },
+    {
+      "name": "Pudding-0.32.0-x64.dmg.blockmap",
+      "size": 254032,
+      "sha256": "74c7fdb1bf23a41128e1cb01779f8e0b87a421eea3966536fa39c7c432e068a9"
+    },
+    {
+      "name": "Pudding-0.32.0-x64.zip",
+      "size": 241817310,
+      "sha256": "fda0fe01fdd1b546f798e0c9fec46f40f6181cfd38df38bd47513ba033a3f66b"
+    },
+    {
+      "name": "Pudding-0.32.0-x64.zip.blockmap",
+      "size": 251612,
+      "sha256": "9174b8693c9f9542091ecea09a8cd1a560dd9513e8917158940d64db4f2c777f"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "57c230ea54aa94678c23f558ec4dbd92c960b96e3a19fb3877e9f52ba5e51b0a"
+    }
+  ]
+}
