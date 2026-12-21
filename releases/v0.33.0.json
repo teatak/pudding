@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.33.0",
+  "tag": "v0.33.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.33.0",
+    "commit": "b1bf84de2716946c9551ed4a2e8aa9a0b0f13123"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "619a4649bebff51cfcfc039bb9c14346416e9a9e"
+  },
+  "releaseNotes": "### Find work from a single start tab\n\n- Select + in the workspace to see your project, conversation tasks, recent work, favorites and Studio items. Search for a finished task or a recent page, or type a web address to open it.\n- Select something already open in the conversation to jump to its tab. The start tab stays available and your tabs keep their order. New destinations open in the start tab itself.\n- Close the last tab to hide the workspace. To keep all your tabs for later, collapse the workspace instead.\n- Web pages keep their layout when you collapse the workspace into a small browser preview and open it again.\n\n### Return to recent results\n\n- Open a recent file, image or code change directly from the conversation. Reopening a review from the start tab keeps the selected file.\n- Find documents, tables and widgets from other conversations in Studio and open them without sending a message.\n\n### Review Git changes in Code mode\n\n- Git status, diff and history queries now use the same approval and sandbox rules as other commands. A read-only review can still be followed by another assignment to the working agent.",
+  "assets": [
+    {
+      "name": "Pudding-0.33.0-arm64.dmg",
+      "size": 231128511,
+      "sha256": "02975d476ad899187b658921d5b8952b40f0732370c7d0b91647119300df2614"
+    },
+    {
+      "name": "Pudding-0.33.0-arm64.dmg.blockmap",
+      "size": 244003,
+      "sha256": "66bcc78056af84be614e58b7daf7731d0802138b5ba0455afe9aeb24fee2593f"
+    },
+    {
+      "name": "Pudding-0.33.0-arm64.zip",
+      "size": 230578669,
+      "sha256": "5861fa107bcb07d58d04504660087728f72d46342d53425af5616e8a6d1ab254"
+    },
+    {
+      "name": "Pudding-0.33.0-arm64.zip.blockmap",
+      "size": 243077,
+      "sha256": "d6f4fff22099a89b383b773e364d60a0c4f381b2335175c02fb24dcfe2056161"
+    },
+    {
+      "name": "Pudding-0.33.0-x64.dmg",
+      "size": 242344357,
+      "sha256": "a303ec49bae9c54f711712db3166beb00bcfc07da07cf58f0078c01cc3b5d5c2"
+    },
+    {
+      "name": "Pudding-0.33.0-x64.dmg.blockmap",
+      "size": 256105,
+      "sha256": "9038cadbe42dd9d71a0ae0d442fe1a63bba3385c811b45fdf4ddb894a3042414"
+    },
+    {
+      "name": "Pudding-0.33.0-x64.zip",
+      "size": 241824145,
+      "sha256": "579b39ee71af551bc6a87d2e6dcfa5c387a2a59adf09e38ca5b772d25b560edb"
+    },
+    {
+      "name": "Pudding-0.33.0-x64.zip.blockmap",
+      "size": 251173,
+      "sha256": "c7f706c76c0bfb52e108d4dacb4c4ef7f7944979791677bf9ac1320b07039991"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "aebfebe6b669f0787f15023eb5d8dbaad4ac29f2fd3ffbf93645cf22bc1fa6d6"
+    }
+  ]
+}
