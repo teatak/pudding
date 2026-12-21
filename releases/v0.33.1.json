@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.33.1",
+  "tag": "v0.33.1",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.33.1",
+    "commit": "685badfa9c70ff14ba0499df5cac7238f57c9a6c"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "619a4649bebff51cfcfc039bb9c14346416e9a9e"
+  },
+  "releaseNotes": "### Find files from the start tab\n\n- In a conversation without a project, open **Session files** from the workspace start tab to see folders you've granted access to and files created in the session. The shortcut stays hidden when the only folder is an empty temporary folder.\n- Conversations linked to a project keep the **Current project** shortcut.\n\n### A more consistent interface\n\n- Buttons, menus and dialogs now share a consistent style across chat, the browser, Studio and settings. Hovered and selected items are easier to distinguish.\n- Single-line messages and attachments now have rounded ends. Long messages still expand and collapse as before.",
+  "assets": [
+    {
+      "name": "Pudding-0.33.1-arm64.dmg",
+      "size": 231172436,
+      "sha256": "5e3f8f62792a964abb73e65d0a232ee49c0c3bb1031a0cc134cdc5e8e7d709de"
+    },
+    {
+      "name": "Pudding-0.33.1-arm64.dmg.blockmap",
+      "size": 244511,
+      "sha256": "df215c6277ff60c18913fcf87d108cbadcdaff27e2befa9679f96757feb35285"
+    },
+    {
+      "name": "Pudding-0.33.1-arm64.zip",
+      "size": 230582203,
+      "sha256": "0b5000ca683e9d7f6ac610d11f898e3ee75ee4fd111dc0134a1da79954e77983"
+    },
+    {
+      "name": "Pudding-0.33.1-arm64.zip.blockmap",
+      "size": 242750,
+      "sha256": "acb26ed28eb2f5b1b1f195386c3d2f8360ceb8dd761f9b1f40925d7ed711e54a"
+    },
+    {
+      "name": "Pudding-0.33.1-x64.dmg",
+      "size": 242365980,
+      "sha256": "dc82c675846db150369f1a8bfd5eedffb7d96bcf8b2a05c8d0e5afadf443c08e"
+    },
+    {
+      "name": "Pudding-0.33.1-x64.dmg.blockmap",
+      "size": 253134,
+      "sha256": "49b0df49c0b7f86640e6304d428a98bb03582059d560303c17afff9f3cbc71f8"
+    },
+    {
+      "name": "Pudding-0.33.1-x64.zip",
+      "size": 241829655,
+      "sha256": "dd094e5b3afcdd22eaabe31293096d50fefa4504ead7984566edbb32f8158a9a"
+    },
+    {
+      "name": "Pudding-0.33.1-x64.zip.blockmap",
+      "size": 251284,
+      "sha256": "8142f56f5330575fb9dc648915dbbf5e6c8ee22dd2e226c607559694ba6693ac"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "a444e2d2cf356bee77ec93d90dcf0db988079654e57fe9cb940544f5d57c71a0"
+    }
+  ]
+}
