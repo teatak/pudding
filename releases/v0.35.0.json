@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.35.0",
+  "tag": "v0.35.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.35.0",
+    "commit": "9c8cc3de7289f717c88ea973ffcb31d8ef5b0d36"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "f1178b6f41e66995ea13124308d2488dc4e2245d"
+  },
+  "releaseNotes": "### Find things from a new tab\n\n- Type in the address bar to see matching favorites, Studio items, tasks, files and browsing history. The list opens below the address bar and keeps your place on the start page.\n- Use Tab or the arrow keys to select a suggestion, then press Enter to open it. Press Esc to close the list and keep what you typed.\n- In either address bar, type a site name like `google` and press Ctrl+Enter to open `https://www.google.com`.\n\n### Switch between browsing and chat\n\n- Quick access and Studio keep a steadier layout when you enter focus mode. Closing the last tab takes you straight back to chat without flashing a white border around the message box.\n- When you reopen Pudding, the Antigravity model picker and voice controls show the last known options while Pudding checks which ones are available.",
+  "assets": [
+    {
+      "name": "Pudding-0.35.0-arm64.dmg",
+      "size": 231185772,
+      "sha256": "43f3fab7b21eec030c23b6cf4719cc799d4d7bd1b03d33e05a649c9494c79440"
+    },
+    {
+      "name": "Pudding-0.35.0-arm64.dmg.blockmap",
+      "size": 244737,
+      "sha256": "7f951d8269ffca5d24b8d91fb9c993cab430dc18bb7adeaa72e6860534e11316"
+    },
+    {
+      "name": "Pudding-0.35.0-arm64.zip",
+      "size": 230599832,
+      "sha256": "7591b26ff4576cd42e7bf351f4baa35aecfa6f9763cc9b55faf48785cafc2657"
+    },
+    {
+      "name": "Pudding-0.35.0-arm64.zip.blockmap",
+      "size": 242127,
+      "sha256": "e1de0d5dace310cabee4a9e92f40cd81ec3adfedb0a1518a29f6c34541587e23"
+    },
+    {
+      "name": "Pudding-0.35.0-x64.dmg",
+      "size": 242426265,
+      "sha256": "d37188bb962ae5dd9319f0a26ec4fd5c53f431779a007606bfe09260f27df585"
+    },
+    {
+      "name": "Pudding-0.35.0-x64.dmg.blockmap",
+      "size": 256438,
+      "sha256": "98b8750a5b6e0839c03aede5e21c067dfe0fa160a4e65a739dc99f1f1af2d9d1"
+    },
+    {
+      "name": "Pudding-0.35.0-x64.zip",
+      "size": 241848177,
+      "sha256": "987c87f17713907b8137be8198de856ce6bc832eb575e469e93de7897b50632b"
+    },
+    {
+      "name": "Pudding-0.35.0-x64.zip.blockmap",
+      "size": 251134,
+      "sha256": "8185dc6eec01c7fb3b91fbd0c0ad64bb9199c9320ea118cf15ded83ec9257ae4"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "c560155f687e6f2c016aeaec5475cd625a81f573c17cb383b3592ca585330a01"
+    }
+  ]
+}
