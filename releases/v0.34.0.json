@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.34.0",
+  "tag": "v0.34.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.34.0",
+    "commit": "6f2883796ac73f9ea3c08874b2d6b186e7f7c245"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "f1178b6f41e66995ea13124308d2488dc4e2245d"
+  },
+  "releaseNotes": "### Find your way back to recent work\n\n- The workspace start tab shows favorites first, then recently visited sites and widgets with the time you last opened them. Favorites and recent sites stay visible when you expand the browser history. Studio has its own grid for pages, tables and widgets.\n- The Recent outputs panel looks through the last five turns that produced files or attachments, even if the latest messages were just conversation. It groups repeated versions of a file and recognizes an image presented from the same path.\n- Indexing starts with this update. You can still find earlier files in the original conversation history.\n\n### Browse in separate tabs\n\n- Open a site from a new workspace tab to keep two copies of the same page open. Links from chat and project documents still reuse a matching tab in the conversation.\n- Stopping a page load restores the previous address. Fixed a problem that could leave websites using background workers stuck loading.",
+  "assets": [
+    {
+      "name": "Pudding-0.34.0-arm64.dmg",
+      "size": 231214142,
+      "sha256": "01e9a222da3e08f1207d56c68ee62bb82ee87d924aff6c3b27d980f5a92673c4"
+    },
+    {
+      "name": "Pudding-0.34.0-arm64.dmg.blockmap",
+      "size": 244346,
+      "sha256": "995350909021c02f9893c60fb235fbf6a04559d1e60c17df41391233e0f4109e"
+    },
+    {
+      "name": "Pudding-0.34.0-arm64.zip",
+      "size": 230595664,
+      "sha256": "01ef4c701c59b458e96a80a1430d4c440335fc44a7dbf2af2537664d95f4591b"
+    },
+    {
+      "name": "Pudding-0.34.0-arm64.zip.blockmap",
+      "size": 242453,
+      "sha256": "b9ac3e9204a8a6db7a391248e13e0b95d896f12eec6d1f408a5c16f49016ecc3"
+    },
+    {
+      "name": "Pudding-0.34.0-x64.dmg",
+      "size": 242388117,
+      "sha256": "567591dbe7f17fec6d2e3b37bbfd60736ca5a546a6a2ee65f866c96da4e15e00"
+    },
+    {
+      "name": "Pudding-0.34.0-x64.dmg.blockmap",
+      "size": 254176,
+      "sha256": "9fddfd3b9a75c822c82d21e41e58f0046a9b997d15ec27b85c7fb0d44de2393b"
+    },
+    {
+      "name": "Pudding-0.34.0-x64.zip",
+      "size": 241844728,
+      "sha256": "62480e3abd7437d9387e4069cf293a3852f982ee3388921447235568400f2523"
+    },
+    {
+      "name": "Pudding-0.34.0-x64.zip.blockmap",
+      "size": 251251,
+      "sha256": "6791e8a8a249c3f4a6fe5358b57bd1549e35f3387d59f1dca0ca43e30aecc15d"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "ba7e7c2a56210b949554ddd3c36b78ebf16b06e890ac3c6601af083e7bef2121"
+    }
+  ]
+}
