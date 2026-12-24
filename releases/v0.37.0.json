@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.37.0",
+  "tag": "v0.37.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.37.0",
+    "commit": "851921853228a295660c2dc9dcdbdfdc5dea88cc"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "e92922a3601e77ebf1f281a0b4cc82fba6963e03"
+  },
+  "releaseNotes": "### Work across conversations\n\n- From a paired device, a main conversation can find and read other main conversations. In Work or Code mode, it can also send a task and receive the result. The receiving conversation uses its own model, permissions and approval settings.\n\n### Review file edits\n\n- Review changes from Codex and ACP agents in the turn that edited the files. Expand a change to compare the lines and undo the edits when needed.\n- When line numbers shift, the assistant can locate edits by matching the surrounding code. Ambiguous matches stop the patch before it writes any files.\n\n### Keep your place\n\n- The assistant can scroll while dragging an item to a destination farther down a web page. When both ends are already in view, the page stays in place.\n- Reading older messages and expanding tool results keeps your place more reliably. The new tab page lists recent outputs separately with their creation times.\n- Selecting the current model and reasoning level closes the menu without saving the same settings again.",
+  "assets": [
+    {
+      "name": "Pudding-0.37.0-arm64.dmg",
+      "size": 231281694,
+      "sha256": "a823605d22e2368a88cd17fea244a6b7e16d08c78282ed25f041d4b46fc92c22"
+    },
+    {
+      "name": "Pudding-0.37.0-arm64.dmg.blockmap",
+      "size": 245159,
+      "sha256": "5d19dbcb8a3a87f62f9ed6d6a1b313ae40dd435bd9e541f699f86584d5e70c2b"
+    },
+    {
+      "name": "Pudding-0.37.0-arm64.zip",
+      "size": 230691139,
+      "sha256": "f1a1c77af67d87b4f253d9fbf649184fab5eca34e7d9543b150ad21775b458e2"
+    },
+    {
+      "name": "Pudding-0.37.0-arm64.zip.blockmap",
+      "size": 243157,
+      "sha256": "72786724b5b5d5b55b3012e3372b3439d10d3f7171ba335a4f5a2c3a6bd83791"
+    },
+    {
+      "name": "Pudding-0.37.0-x64.dmg",
+      "size": 242452550,
+      "sha256": "cf71584e2a2fb52fa628afc7845f8350a1babe7c664d37449f6f6d6380b69d9f"
+    },
+    {
+      "name": "Pudding-0.37.0-x64.dmg.blockmap",
+      "size": 256855,
+      "sha256": "bd5d07ba5005c6e5428a948bc2a381af6f0b3de5e1902916947b414de3c03c43"
+    },
+    {
+      "name": "Pudding-0.37.0-x64.zip",
+      "size": 241946289,
+      "sha256": "6fa342bd65169de604838c291a93fbbf34355b9838fd225bd1b41afa67c346d0"
+    },
+    {
+      "name": "Pudding-0.37.0-x64.zip.blockmap",
+      "size": 251552,
+      "sha256": "0af1b927ba07cab6ea38667a5f0ed94d080cef7fc5aaf9ac565fabfd0ca9d6c7"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "84ddf376ccd1686167852af79aa7ecf40ac7e97ced6884e6c267a10ce787ec2d"
+    }
+  ]
+}
