@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.39.0",
+  "tag": "v0.39.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.39.0",
+    "commit": "e5508657d9722e9dc881b1ff4437210648db0df3"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "391b39cbc7743b4ff8f1765d0ec9aec6f2af5a4a"
+  },
+  "releaseNotes": "### Schedule recurring work\n\n- Use a five-field Cron expression for custom schedules and preview what it means before saving. Daily, weekly and Cron schedules can start and end at times you choose.\n- Schedule work in the background with Codex using the account selected for the conversation. Pudding must be running for tasks to start on time.\n- Ask the assistant to delete several scheduled tasks from the same conversation at once.\n\n### Find models and check usage\n\n- The model picker keeps your selection in view when you reopen a long list and fits more reliably in short windows.\n- Retrying a failed quota check shows progress while Pudding fetches the latest balance.\n\n### Celebrate the New Year\n\n- The message box has a new fireworks animation. With reduced motion enabled, the fireworks stay still.",
+  "assets": [
+    {
+      "name": "Pudding-0.39.0-arm64.dmg",
+      "size": 231410906,
+      "sha256": "633e67b301518dc41bd0094c38a0442ffef3714f38da37ce7307f385413a3e07"
+    },
+    {
+      "name": "Pudding-0.39.0-arm64.dmg.blockmap",
+      "size": 243893,
+      "sha256": "c144e09ca3d28418854f10bff7337372d236ae2b4734c39d4e8bc4ed900ebab2"
+    },
+    {
+      "name": "Pudding-0.39.0-arm64.zip",
+      "size": 230817600,
+      "sha256": "59988198865cd37522ebd132e0904c6ae0782d256b1eb3325ffc615d44f973de"
+    },
+    {
+      "name": "Pudding-0.39.0-arm64.zip.blockmap",
+      "size": 242523,
+      "sha256": "820e164b50d8058ed11fdccde6b168bef831c1e4689e6c054ab17055b5eaf959"
+    },
+    {
+      "name": "Pudding-0.39.0-x64.dmg",
+      "size": 242622410,
+      "sha256": "bc292e4480d5924e4aedc5569a27a1c60d4d4c76f1d4aebab6bb43af6ca1047e"
+    },
+    {
+      "name": "Pudding-0.39.0-x64.dmg.blockmap",
+      "size": 255228,
+      "sha256": "4192b4511766f9b5a3a93ec57023a2c799c9512c39d89e0393cf5797a0479e07"
+    },
+    {
+      "name": "Pudding-0.39.0-x64.zip",
+      "size": 242078408,
+      "sha256": "35a4736b7eff5bde963877d50e6a16b841dddfdadfe0791889f760da8004225d"
+    },
+    {
+      "name": "Pudding-0.39.0-x64.zip.blockmap",
+      "size": 251689,
+      "sha256": "3a3db248519ec97c64f2210c9d52f21da66998c105087c122201755ee3113f5f"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "e3e457c6b7e1d5041370d3b4da2724a7e1e0f9acc80bf4c6a19c4433f447207f"
+    }
+  ]
+}
