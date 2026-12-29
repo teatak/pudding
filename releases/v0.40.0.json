@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.40.0",
+  "tag": "v0.40.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.40.0",
+    "commit": "2b794ba7415dc99ec2802a396ca6e7b33e0430de"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "e2215bea39e8a0b85acd8283b465788cb6985801"
+  },
+  "releaseNotes": "### Choose when to approve a Git push\n\n- On macOS, when Antigravity asks to push a branch in Auto mode, you can allow it once or remember the decision for this conversation. It applies only to regular pushes from the same repository to the same remote name, push URL and branch. Force pushes and branch deletions still go through the usual approval process.\n- Revoke a remembered push in Temporary permissions. Changing approval mode or restarting Pudding clears it too.\n- Smart approval settings explain what the review model receives and when Pudding will ask you to decide.\n\n### Find matches across project folders\n\n- Pudding searches multiple folders in parallel and keeps results in workspace order. On long lines, the preview keeps the first match in view.\n\n### Work remotely and capture screenshots\n\n- Remote app approval cards show the app identifier when a desktop name is unavailable. You can approve or deny the request without waiting for a lookup.\n- External MCP clients now receive browser screenshots without creating an extra local copy. The original is available as an attachment for export on demand.",
+  "assets": [
+    {
+      "name": "Pudding-0.40.0-arm64.dmg",
+      "size": 231386800,
+      "sha256": "6094715867b8ade9362db4a6b666e477ed564fd2d633c9ba336e9dabd9478b97"
+    },
+    {
+      "name": "Pudding-0.40.0-arm64.dmg.blockmap",
+      "size": 246358,
+      "sha256": "2ad325c45a3fe0d720ac756e4c804497a135820cba179b20a16e484f39df4010"
+    },
+    {
+      "name": "Pudding-0.40.0-arm64.zip",
+      "size": 230829450,
+      "sha256": "6898ad3f07ae2fa40137720129e8201615da765ddbc6a8d5dba66399b04c1cff"
+    },
+    {
+      "name": "Pudding-0.40.0-arm64.zip.blockmap",
+      "size": 242711,
+      "sha256": "8af279364343d13f1ffbbb7b2590c937718d8564f03b36307acd799e41c3fd3b"
+    },
+    {
+      "name": "Pudding-0.40.0-x64.dmg",
+      "size": 242600202,
+      "sha256": "2e7eeccb16faec9b9d144f28010f2f095a0a54a04a4fe821e7a87d717c944522"
+    },
+    {
+      "name": "Pudding-0.40.0-x64.dmg.blockmap",
+      "size": 256298,
+      "sha256": "f62b40d78e21a6f4ce3791c765a8adb95a1617a699da0dfaa9b03a3d66344227"
+    },
+    {
+      "name": "Pudding-0.40.0-x64.zip",
+      "size": 242092709,
+      "sha256": "ae129569d7bb31678580cb2771c08cd1b6ac4ba6ac07bcefa03b0c14b9c71d25"
+    },
+    {
+      "name": "Pudding-0.40.0-x64.zip.blockmap",
+      "size": 251510,
+      "sha256": "e18e6e20a2eea393d74b7e5051023e1bccbb707cc0ad75f74538211ad485bca2"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "1a0fb49ace89b9ba850758aa4f0096e18659424e07d769ef6a0dfd2bdd53162b"
+    }
+  ]
+}
