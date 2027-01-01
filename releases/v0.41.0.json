@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "version": "0.41.0",
+  "tag": "v0.41.0",
+  "channel": "stable",
+  "source": {
+    "repository": "teatak/pudding-desktop",
+    "tag": "v0.41.0",
+    "commit": "bb4624891ec39ad138b962ff7a8c141c715617be"
+  },
+  "core": {
+    "repository": "teatak/pudding-core",
+    "commit": "1daaeca18c947244a6f147aab7c5b177907d6331"
+  },
+  "releaseNotes": "### Open and copy links\n\n- Right-click a web link in a conversation to open it in your default browser or copy its address. A regular click still opens the link in Pudding.\n\n### Review project scripts\n\n- On macOS, allow a supported script once or let it run again in this chat. For built-in commands, Pudding checks the script contents, arguments, directory, environment and access scope. For external agents, the choice is tied to the agent, script, arguments and directory. The agent's environment and dependencies can change.\n- Revoke repeat access in Temporary permissions or restart Pudding to clear it.\n- In Auto mode, Smart approval can use up to four recent user messages, plans, tool summaries and earlier decisions to review commands. For eligible scripts, it also receives redacted code, Git status and file comparisons. The agent can try a less privileged approach before asking you to decide.\n\n### Keep working in longer conversations\n\n- Automatic summaries use smaller batches for very long conversations and have more time to finish. When an agent reports no available models, the picker now says so.\n- File edits can recover from more patch mismatches. In projects with multiple folders, Pudding can suggest an absolute path when a relative path has a single match in the allowed folders.",
+  "assets": [
+    {
+      "name": "Pudding-0.41.0-arm64.dmg",
+      "size": 231479005,
+      "sha256": "c3793947152b6e8c8f4878238e5cb86ce983aa8b49be9814bba832df5373ae03"
+    },
+    {
+      "name": "Pudding-0.41.0-arm64.dmg.blockmap",
+      "size": 245912,
+      "sha256": "811677bb5e5ea53281e0a6cc7035cbde15016047c21d450c44fd15e3178391a6"
+    },
+    {
+      "name": "Pudding-0.41.0-arm64.zip",
+      "size": 230924729,
+      "sha256": "dc0236bc761830fc3544ffed8885927b9d6463db213b1d3753fcb1a7ae53a3e6"
+    },
+    {
+      "name": "Pudding-0.41.0-arm64.zip.blockmap",
+      "size": 242872,
+      "sha256": "2a929881830a236a30cbe26ff2fa2ae60dab9547b3f9ae64692cf5d287539c99"
+    },
+    {
+      "name": "Pudding-0.41.0-x64.dmg",
+      "size": 242767715,
+      "sha256": "c97b4f07a62649f54ea6b945386bb82db306d7afc882de476ecb7e07f05b4922"
+    },
+    {
+      "name": "Pudding-0.41.0-x64.dmg.blockmap",
+      "size": 256660,
+      "sha256": "9d1305a6bdaf6ce139552abeb8079fbe3f7b84d23cbe86add8d752d69c9b6878"
+    },
+    {
+      "name": "Pudding-0.41.0-x64.zip",
+      "size": 242203312,
+      "sha256": "c510d078ca39f259e70f897970af8ffe1ac5638f71b423779a2aab1ecffd03f8"
+    },
+    {
+      "name": "Pudding-0.41.0-x64.zip.blockmap",
+      "size": 251120,
+      "sha256": "dde0532250dc1091f570153331e4cbfbe929ceee7b50d90114b75bbfef5d4cb9"
+    },
+    {
+      "name": "latest-mac.yml",
+      "size": 846,
+      "sha256": "b4c06ce27126946cda3a82f61db80426e447ff3de4301d531f50c0d95a108c54"
+    }
+  ]
+}
